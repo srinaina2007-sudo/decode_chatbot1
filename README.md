@@ -1,30 +1,52 @@
-# AI Chatbot with Memory
+# 🤖 My AI Chatbot
 
-## Features
+An AI-powered chatbot built with **Python**, **Streamlit**, **SQLite**, and **Google Gemini AI**. It provides secure login, chat history, and intelligent real-time conversations.
 
-- Chat with AI
-- Remembers previous messages
-- Built using Streamlit
-- Uses Ollama locally
-- No paid API required
+## 🚀 Live Demo
 
-## Technologies
+🔗 https://decodechatbot1-lrqhmcqnyqbruafvmxairt.streamlit.app/
+
+## ✨ Features
+
+- 🔐 User Authentication
+- 🤖 Google Gemini AI Integration
+- 💬 Real-time Chat
+- 📚 Chat History
+- 📝 Auto Chat Titles
+- ➕ New Chat
+- 🗑 Delete Chats
+- 🚪 Logout
+- ☁️ Streamlit Cloud Deployment
+
+## 🛠️ Tech Stack
 
 - Python
 - Streamlit
-- Ollama
-- Llama 3.2
+- Google Gemini API
+- SQLite
+- Git & GitHub
 
-## How to Run
+## ▶️ Run Locally
 
-1. Install dependencies
-
+```bash
+git clone https://github.com/srinaina2007-sudo/decode_chatbot1.git
+cd decode_chatbot1
 pip install -r requirements.txt
-
-2. Start Ollama
-
-ollama run llama3.2
-
-3. Run project
-
 streamlit run app.py
+```
+
+Create a `.env` file:
+
+```env
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+```
+
+## 👨‍💻 Author
+
+**Sri Naina**
+
+- GitHub: https://github.com/srinaina2007-sudo
+
+## ⭐ Support
+
+If you found this project helpful, please give it a ⭐ on GitHub!
